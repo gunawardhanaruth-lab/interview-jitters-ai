@@ -1,0 +1,21 @@
+{
+  "name": "interview-jitters-bot",
+  "version": "1.0.0",
+  "description": "An AI-powered interview practice bot with emotional intelligence and ML feedback.",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "AI",
+    "NLP",
+    "Interview",
+    "Practice"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
